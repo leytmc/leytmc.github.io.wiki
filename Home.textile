@@ -9,8 +9,7 @@
             <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
         <div class="p-2 d-flex">
             <div class="col-4 border-right" style="margin-right: 40px;">
->
-                
+           
                 <section class="secBorder">
                     <h2 style="font-size:30px">Développeuse Front-end<br>
                     Email-développeuse</h2>
