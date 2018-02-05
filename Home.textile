@@ -9,11 +9,7 @@
             <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
         <div class="p-2 d-flex">
             <div class="col-4 border-right" style="margin-right: 40px;">
-                <section>
-                    <div id="logo" style="background: #444;border-radius: 50%;padding: 10px 24px 10px 0;width: 62%;text-align: center;margin:0 auto 10px;">
-                        <img style="width:150px" class="logo" src="http://leytmc.fr/img/logotec/logo-mch-170904.svg" alt="Logo MCH">
-                    </div>
-                </section>
+>
                 
                 <section class="secBorder">
                     <h2 style="font-size:30px">Développeuse Front-end<br>
