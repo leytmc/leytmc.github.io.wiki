@@ -21,7 +21,7 @@
                 </section>
                 <hr>
                 <section class="resosocio" style="margin:40px auto 0;padding-bottom:10px">
-                    <p><a href="http://leytmc.fr" target="_blank">leytmc.fr</a><br><br><a href="https://github.com/leytmc/leytmc.github.io/wiki">github</a><br><br><a href="https://www.linkedin.com/in/marie-claire-huynh-917a66120/" target="_blank">linkedin</a><br><br><a href="https://twitter.com/leytmc" target="_blank">twitter</a></p>
+                    <p><a href="http://leytmc.fr" target="_blank">leytmc.fr</a> / <a href="https://github.com/leytmc/leytmc.github.io/wiki">github</a> / <a href="https://www.linkedin.com/in/marie-claire-huynh-917a66120/" target="_blank">linkedin</a> / <a href="https://twitter.com/leytmc" target="_blank">twitter</a></p>
                 </section>
                 <hr>
                 <section class="text-center">
