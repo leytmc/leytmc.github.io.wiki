@@ -30,10 +30,7 @@
                 <section class="text-center">
                     <h2 class="bgFontColor badge px-3"  style="font-size:20px; background:#67bfab;margin:20px 0;color:#fff">Centres d'intérêts</h2>
                     <div class="d-flex align-content-start flex-wrap">
-                        <p class="col-6 text-center"><i class="fas fa-pencil-alt" style="font-size:30px; color:#f59191"></i><br>Dessiner</p>
-                        <p class="col-6 text-center"><i class="fas fa-code" style="font-size:30px; color:#f59191"></i><br>Coder</p>
-                        <p class="col-6 text-center"><i class="fas fa-wrench" style="font-size:30px; color:#f59191"></i><br>Bricoler</p>
-                        <p class="col-6 text-center"><i class="fas fa-plane" style="font-size:30px; color:#f59191"></i><br>Voyager</p>
+                        <p class="col-6 text-center">Dessiner / Coder / Bricoler / Voyager</p>
                     </div>
                 </section>                
             </div>
