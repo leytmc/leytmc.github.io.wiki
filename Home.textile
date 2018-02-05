@@ -1,43 +1,46 @@
 <meta charset="UTF-8">
     <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
     <link href="https://fonts.googleapis.com/css?family=PT+Sans" rel="stylesheet">
+    <script defer src="https://use.fontawesome.com/releases/v5.0.6/js/all.js"></script>
     <script src="https://code.jquery.com/jquery-3.3.1.min.js" integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script>
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
 </head>
 
-<body>
-    <header><h1 class="bgFontColor">Recherche de stage gratuit : Développeuse d'applications<br><span>2.5 mois (10 semaines) du lundi 16 avril au mercredi 27 juin 2018</span></h1></header>
+<body style="font-family:Arial, sans-serif">
+    <header style="background:#67bfab;text-align:center;padding:10px 0;color:#FFF;margin:0 0 20px"><h1 class="bgFontColor">Recherche de stage gratuit : Développeuse d'applications<br><span>2.5 mois (10 semaines) du lundi 16 avril au mercredi 27 juin 2018</span></h1></header>
     <div class="container">
         <div class="p-2 d-flex">
-            <div class="col-4 border-right">
+            <div class="col-4 border-right" style="margin-right: 40px;">
                 <section>
-                    <div id="logo" style="background:#444;border-radius:50%;padding:10px 20px"><img style="width:150px" class="logo" src="http://leytmc.fr/img/logotec/logo-mch-170904.svg" alt="Logo MCH"></div>
+                    <div id="logo" style="background: #444;border-radius: 50%;padding: 10px 24px 10px 0;width: 62%;text-align: center;margin:0 auto 10px;">
+                        <img style="width:150px" class="logo" src="http://leytmc.fr/img/logotec/logo-mch-170904.svg" alt="Logo MCH">
+                    </div>
                 </section>
                 
                 <section class="secBorder">
-                    <h2>Développeuse Front-end<br>
+                    <h2 style="font-size:30px">Développeuse Front-end<br>
                     Email-développeuse</h2>
-                    <h3 class="text-secondary">Conceptrice Développeuse Informatique <span>(en cous d'acquisition)</span></h3>
+                    <h3 class="text-secondary" style="font-size:26px">Concepteur Développeuse Informatique <span style="font-size:16px">(en cours d'acquisition)</span></h3>
                     <h4 class="colorRose">Marie-Claire Huynh</h4>
                     <p>35 ans (82)</p>
-                    <p class="colorVert"><a href="mailto:leytmc@gmail.com">leytmc@gmail.com</a></p>
+                    <p class="colorVert"><a href="mailto:leytmc@gmail.com" target="_blank">leytmc@gmail.com</a></p>
                     
                 </section>
-                
-                <section class="resosocio">
-                    <p><span class="www">www</span>&nbsp;&nbsp;&nbsp;<a href="http://leytmc.fr" target="_blank">leytmc.fr</a></p>
-                    <p><a href="https://github.com/leytmc"><img src="images/github-sign.svg" >github</a></p>
-                    <p><a href="https://www.linkedin.com/in/marie-claire-huynh-917a66120/" target="_blank"><img src="images/linkedin-sign.svg">linkedin</a></p>
-                    <p><a href="https://twitter.com/leytmc" target="_blank"><img src="images/twitter-logo.svg">twitter</a></p>
+                <hr>
+                <section class="resosocio" style="margin:40px auto 0;padding-bottom:10px">
+                    <p><span style="background:#f59191;border-radius:4px;color:#FFF;font-size:12px;padding:11px 6px">www</span>&nbsp;&nbsp;&nbsp;<a href="http://leytmc.fr" target="_blank">leytmc.fr</a></p>
+                    <p class="d-flex align-items-center"><i class="fab fa-github-square" style="font-size:40px; color:#f59191"></i>&nbsp;&nbsp;&nbsp;<a href="https://github.com/leytmc">github</a></p>
+                    <p class="d-flex align-items-center"><i class="fab fa-linkedin" style="font-size:40px; color:#f59191"></i>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/marie-claire-huynh-917a66120/" target="_blank">linkedin</a></p>
+                    <p class="d-flex align-items-center"><i class="fab fa-twitter-square" style="font-size:40px; color:#f59191"></i>&nbsp;&nbsp;&nbsp;<a href="https://twitter.com/leytmc" target="_blank">twitter</a></p>
                 </section>
-                
+                <hr>
                 <section class="text-center">
-                    <h2 class="bgFontColor badge px-3">Centres d'intérêts</h2>
+                    <h2 class="bgFontColor badge px-3"  style="font-size:20px; background:#67bfab;margin:20px 0;color:#fff">Centres d'intérêts</h2>
                     <div class="d-flex align-content-start flex-wrap">
-                        <p class="col-6 text-center"><span class="glyphicon glyphicon-search" aria-hidden="true"></span><br>Dessiner</p>
-                        <p class="col-6 text-center"><span class="hobbyIco"><img src="images/code.svg"></span><br>Coder</p>
-                        <p class="col-6 text-center"><span class="hobbyIco"><img src="images/tool.svg"></span><br>Bricoler</p>
-                        <p class="col-6 text-center"><span class="hobbyIco"><img src="images/world.svg"></span><br>Voyager</p>
+                        <p class="col-6 text-center"><i class="fas fa-pencil-alt" style="font-size:30px; color:#f59191"></i><br>Dessiner</p>
+                        <p class="col-6 text-center"><i class="fas fa-code" style="font-size:30px; color:#f59191"></i><br>Coder</p>
+                        <p class="col-6 text-center"><i class="fas fa-wrench" style="font-size:30px; color:#f59191"></i><br>Bricoler</p>
+                        <p class="col-6 text-center"><i class="fas fa-plane" style="font-size:30px; color:#f59191"></i><br>Voyager</p>
                     </div>
                 </section>                
             </div>
@@ -45,18 +48,18 @@
             <div class="paddingBloc">
                 <section>
                     <h2 class="colorVert">Compétences</h2>
-                    <ul>
-                        <li class="badge badge-secondary badge-pill">Refonte / intégration site web</li>
-                        <li class="badge badge-secondary badge-pill">HTML5 / CSS3</li>
-                        <li class="badge badge-secondary badge-pill">Intégration email responsive HTML</li>
-                        <li class="badge badge-secondary badge-pill">Javascript / Angular4 / MongoDB</li>
-                        <li class="badge badge-secondary badge-pill">PHP / Laravel / Mysql</li>
-                        <li class="badge badge-secondary badge-pill">JAVA JEE / Spring</li>
-                        <li class="badge badge-secondary badge-pill">Android</li>
-                        <li class="badge badge-secondary badge-pill">Git</li>
-                        <li class="badge badge-secondary badge-pill">Wordpress</li>
-                        <li class="badge badge-secondary badge-pill">Photoshop</li>
-                        <li class="badge badge-secondary badge-pill">Illustrator</li>
+                    <ul style="padding:0">
+                        <li class="badge badge-secondary badge-pill" style="padding: 4px 10px;line-height: 1.2em;margin: 6px 4px;">Refonte / intégration site web</li>
+                        <li class="badge badge-secondary badge-pill" style="padding: 4px 10px;line-height: 1.2em;margin: 6px 4px;">HTML5 / CSS3</li>
+                        <li class="badge badge-secondary badge-pill" style="padding: 4px 10px;line-height: 1.2em;margin: 6px 4px;">Intégration email responsive HTML</li>
+                        <li class="badge badge-secondary badge-pill" style="padding: 4px 10px;line-height: 1.2em;margin: 6px 4px;">Javascript / Angular4 / MongoDB</li>
+                        <li class="badge badge-secondary badge-pill" style="padding: 4px 10px;line-height: 1.2em;margin: 6px 4px;">PHP / Laravel / Mysql</li>
+                        <li class="badge badge-secondary badge-pill" style="padding: 4px 10px;line-height: 1.2em;margin: 6px 4px;">JAVA JEE / Spring</li>
+                        <li class="badge badge-secondary badge-pill" style="padding: 4px 10px;line-height: 1.2em;margin: 6px 4px;">Android</li>
+                        <li class="badge badge-secondary badge-pill" style="padding: 4px 10px;line-height: 1.2em;margin: 6px 4px;">Git</li>
+                        <li class="badge badge-secondary badge-pill" style="padding: 4px 10px;line-height: 1.2em;margin: 6px 4px;">Wordpress</li>
+                        <li class="badge badge-secondary badge-pill" style="padding: 4px 10px;line-height: 1.2em;margin: 6px 4px;">Photoshop</li>
+                        <li class="badge badge-secondary badge-pill" style="padding: 4px 10px;line-height: 1.2em;margin: 6px 4px;">Illustrator</li>
                     </ul>
                 </section>
                 <section>
